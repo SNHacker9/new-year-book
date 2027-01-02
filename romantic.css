@@ -1,0 +1,91 @@
+/* Personal, editable romantic details layered over the main theme. */
+.cover-dedication { position: relative; z-index: 1; margin: 17px 0 0; color: rgba(244,233,220,.75); font: italic 20px/1.1 var(--serif); }
+.memory-prompt { display: block; max-width: 235px; margin-top: 22px; color: #35405a; font: 500 15px/1.38 var(--serif); letter-spacing: .005em; text-shadow: 0 1px 0 rgba(255,255,255,.35); }
+.month-page:nth-of-type(12) .month-copy { padding-bottom: 72px; }
+.month-page:nth-of-type(12) .month-number { position: relative; top: -34px; }
+.month-page:nth-of-type(12) .memory-prompt { position: relative; bottom: 58px; }
+.month-page:nth-of-type(12) .dedication-controls { z-index: 30; pointer-events: auto; }
+.month-page:nth-of-type(12) .dedication-controls button,
+.month-page:nth-of-type(12) .dedication-controls input { position: relative; z-index: 31; pointer-events: auto; }
+.month-page[data-page="11"] .dedication-controls { top: 24px; right: 24px; bottom: auto; }
+.letter-page .royal-letter .dedication-controls { position: relative; z-index: 50; top: auto; right: auto; bottom: auto; display: flex !important; justify-content: center; visibility: visible; opacity: 1; pointer-events: auto; margin: 34px auto 8px; transform: translateY(10px); }
+.letter-page .royal-letter .dedication-button { position: static; right: auto; bottom: auto; }
+.month-page[data-page="11"] .month-number { position: absolute; top: 190px; right: 0; margin: 0; transform: none; }
+.book-page:not(.active), .page-cover:not(.active) { display: none !important; visibility: hidden !important; }
+.book-page.active { visibility: visible; }
+.replay-button { display: block; margin: 27px auto 0; border: 1px solid rgba(128,85,53,.55); border-radius: 30px; padding: 10px 16px; color: #805535; background: rgba(255,250,235,.32); font: 600 9px var(--sans); letter-spacing: .14em; text-transform: uppercase; cursor: pointer; }
+.replay-button b { margin-left: 6px; color: #a96958; font-size: 15px; }
+.letter-message { position: relative; z-index: 1; color: #4d3d49; font: 20px/1.45 var(--serif); }
+.letter-message p { margin: 0 0 16px; }
+.letter-message p:first-child { color: #805535; font-size: 25px; font-style: italic; }
+.letter-message strong { color: #a5535c; font-weight: 700; letter-spacing: .04em; }
+.letter-page.celebrate:after { content: "✦  ❀  ✧  ❁  ✦  ❀  ✧"; position: absolute; inset: 12% 5% auto; color: rgba(240,210,157,.65); text-align: center; font-size: 22px; letter-spacing: 1.3em; pointer-events: none; animation: final-sparkle 1.8s ease-out both; }
+.dedication-controls { position: absolute; right: 26px; bottom: 22px; z-index: 4; display: flex; align-items: center; gap: 5px; }
+.dedication-button, .audio-skip { display: inline-flex; align-items: center; gap: 8px; border: 1px solid rgba(216,172,101,.58); border-radius: 30px; padding: 9px 13px; color: #806b69; background: rgba(255,250,242,.78); box-shadow: 0 6px 14px rgba(16,26,56,.08); font: 600 9px var(--sans); letter-spacing: .12em; text-transform: uppercase; cursor: pointer; transition: transform .25s ease, background .25s ease, box-shadow .25s ease; }
+.audio-skip { padding: 8px 9px; letter-spacing: .02em; font-size: 8px; }
+.dedication-button:hover, .dedication-button.is-playing, .audio-skip:hover { color: #fff8ef; background: #a96973; box-shadow: 0 8px 20px rgba(169,105,115,.3); transform: translateY(-2px); }
+.dedication-button .audio-icon { color: #b97878; font-size: 16px; }.dedication-button.is-playing .audio-icon { color: #f0d29d; animation: music-pulse .8s ease-in-out infinite; }.audio-state { color: #b97878; font-size: 11px; }.dedication-button.is-playing .audio-state { color: #f0d29d; }
+@keyframes final-sparkle { 0% { opacity: 0; transform: scale(.6) translateY(18px); } 45% { opacity: 1; } 100% { opacity: 0; transform: scale(1.15) translateY(-12px); } }
+@keyframes music-pulse { 0%,100% { transform: scale(.9); } 50% { transform: scale(1.18); } }
+.dedication-controls .audio-slider { width: 0; max-width: 0; opacity: 0; accent-color: #a96973; cursor: pointer; transition: width .3s ease, max-width .3s ease, opacity .3s ease; }
+.dedication-controls.expanded .audio-slider { width: 112px; max-width: 112px; opacity: 1; }
+.background-toggle { position: fixed; z-index: 12; left: 50%; bottom: 86px; width: 46px; height: 46px; transform: translateX(-50%); border: 1px solid rgba(240,210,157,.72); border-radius: 50%; color: var(--gold-light); background: rgba(16,26,56,.84); box-shadow: 0 8px 22px rgba(0,0,0,.28); font: 20px var(--serif); cursor: pointer; transition: transform .25s ease, color .25s ease, background .25s ease, box-shadow .25s ease; }
+.background-toggle:hover, .background-toggle.is-playing { color: #fff8ef; background: #a96973; box-shadow: 0 10px 26px rgba(169,105,115,.38); }
+.background-toggle:hover { transform: translateX(-50%) translateY(-3px); }
+.background-toggle.is-playing { animation: background-pulse 2.2s ease-in-out infinite; }
+.book-controls { position: relative; z-index: 50; pointer-events: auto; }
+.book-controls .control-button { position: relative; z-index: 51; pointer-events: auto; }
+@keyframes background-pulse { 0%,100% { box-shadow: 0 8px 22px rgba(0,0,0,.28); } 50% { box-shadow: 0 10px 30px rgba(233,181,172,.38); } }
+.month-photo img.photo-01 { object-fit: contain; background: #f5e8dc; transform: rotate(-90deg) scale(.72); }
+.month-photo img.photo-09 { object-fit: contain; background: #f5e8dc; transform: rotate(-90deg) scale(.72); }
+.month-photo img.photo-05,
+.month-photo img.photo-06,
+.month-photo img.photo-12 { object-fit: contain; background: #f5e8dc; }
+@media (max-width: 760px) {
+  .book-app { overflow-x: hidden; }
+  .topbar { padding-top: 4px; }
+  .book-stage { width: calc(100% - 28px); height: 760px; min-height: 0; margin-top: 28px; margin-bottom: 28px; }
+  .book-page { padding-left: 24px; padding-right: 24px; }
+  .page-cover h1 { font-size: clamp(55px, 16vw, 72px); }
+  .cover-dedication { max-width: 255px; margin-left: auto; margin-right: auto; font-size: 17px; }
+  .month-copy h2 { font-size: clamp(49px, 14vw, 62px); }
+  .memory-prompt { max-width: 210px; margin-top: 16px; font-size: 12px; }
+  .month-page:nth-of-type(12) .month-copy { padding-bottom: 110px; }
+  .month-page:nth-of-type(12) .month-number { top: -42px; }
+  .month-page[data-page="11"] .month-number { top: 178px; right: 0; }
+  .month-page:nth-of-type(12) .memory-prompt { bottom: 92px; }
+  .royal-letter { width: 94%; padding: 34px 28px 30px; }
+  .royal-letter .placeholder-text { font-size: 19px; }
+  .royal-letter .placeholder-label { font-size: 21px; }
+  .dedication-button { right: 18px; bottom: 14px; padding: 8px 10px; font-size: 8px; }
+  .dedication-controls { right: 14px; bottom: 12px; gap: 3px; }
+  .dedication-button { padding: 8px 9px; }
+  .audio-skip { padding: 7px 6px; font-size: 7px; }
+  .dedication-controls.expanded .audio-slider { width: 82px; max-width: 82px; }
+  .background-toggle { bottom: 68px; width: 42px; height: 42px; font-size: 18px; }
+  .grand-gift-button { width: 94vw; height: 420px; }
+  .grand-gift-box { transform: scale(.88); }
+  .grand-gift-button:hover .grand-gift-box { transform: scale(.91) translateY(-6px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}
+/* Page 11 keeps its number, memory, and music control in a stable vertical flow. */
+.month-page[data-page="11"]:nth-of-type(12) .month-copy { padding-bottom: 88px; }
+.month-page[data-page="11"]:nth-of-type(12) .month-number { position: relative; top: -18px; right: auto; margin-top: 10px; transform: none; }
+.month-page[data-page="11"]:nth-of-type(12) .memory-prompt { position: relative; bottom: auto; top: -35px; margin-top: 18px; }
+.month-page[data-page="11"]:nth-of-type(12) .dedication-controls { top: auto; right: 24px; bottom: 20px; }
+.month-page[data-page="11"]:nth-of-type(12) .dedication-controls { z-index: 100; }
+.month-page[data-page="11"]:nth-of-type(12) .dedication-controls { width: max-content; }
+.month-page[data-page="11"]:nth-of-type(12) .dedication-button { min-width: 178px; justify-content: center; position: relative; z-index: 101; pointer-events: auto; }
+.month-page[data-page="11"]:nth-of-type(12) .dedication-controls:hover { transform: translateY(-2px); }
+.month-page[data-page="11"]:nth-of-type(12) .dedication-controls:hover .dedication-button { color: #fff8ef; background: #a96973; box-shadow: 0 8px 20px rgba(169,105,115,.3); transform: translateY(-2px); }
+@media (max-width:760px) {
+  .month-page[data-page="11"]:nth-of-type(12) .month-copy { padding-bottom: 118px; }
+  .month-page[data-page="11"]:nth-of-type(12) .month-number { top: -18px; margin-top: 8px; font-size: 76px; }
+  .month-page[data-page="11"]:nth-of-type(12) .memory-prompt { top: -42px; }
+  .month-page[data-page="11"]:nth-of-type(12) .dedication-controls { right: 14px; bottom: 12px; }
+}
+/* Preserve the complete original photo instead of cropping it inside the frame. */
+.month-photo img { object-fit: contain; object-position: center; background: #f5e8dc; filter: none; image-rendering: auto; }
+.book-stage { touch-action: pan-y; }

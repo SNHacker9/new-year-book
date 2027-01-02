@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101a38" />
+    <meta name="description" content="A New Year memory book for NS." />
+    <title>NS · A Year in Love ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="page-turn.css" />
+    <link rel="stylesheet" href="romantic.css" />
+  </head>
+  <body>
+    <div class="grain" aria-hidden="true"></div>
+    <audio id="background-audio" preload="auto" loop playsinline aria-hidden="true"></audio>
+    <section class="grand-gift" id="grand-gift" aria-label="Open your New Year gift">
+      <button class="grand-gift-button" id="grand-gift-button" type="button" aria-expanded="false" aria-controls="book-app">
+        <span class="grand-gift-eyebrow">A little surprise, made just for you</span>
+        <span class="grand-gift-box" aria-hidden="true"><span class="grand-lid"></span><span class="grand-body"></span><span class="grand-ribbon-v"></span><span class="grand-ribbon-h"></span><span class="grand-bow grand-bow-left"></span><span class="grand-bow grand-bow-right"></span><span class="grand-knot"></span></span>
+        <span class="grand-gift-action">Tap to unwrap <b>✦</b></span>
+      </button>
+    </section>
+    <main class="book-app locked" id="book-app" aria-hidden="true">
+      <header class="topbar wrap">
+        <a class="brand" href="#cover" aria-label="Back to cover">♡</a>
+        <span class="book-label">a little book for my forever person</span>
+        <span class="page-count" aria-live="polite"><span id="current-page">01</span> / <span id="total-pages">14</span></span>
+      </header>
+
+      <section class="book-stage wrap" aria-label="New Year memory book">
+        <article class="book-page page-cover active" data-page="0" id="cover" aria-hidden="false">
+          <div class="cover-ring" aria-hidden="true"></div>
+          <p class="eyebrow">For the love of my life</p>
+          <h1>To my<br /><em>beautiful love.</em></h1>
+          <p class="cover-subtitle">A little book of our memories,<br />and all the reasons I will choose you in every year to come.</p>
+          <p class="cover-dedication">For the woman who makes every year feel like home.</p>
+          <div class="year-bridge" aria-label="From 2026 into 2027"><span>2026</span><i>✦</i><strong>2027</strong></div>
+          <button class="open-button" data-action="next">Begin our story <span>↗</span></button>
+          <div class="cover-love-note"><span></span><p>My favourite place<br /><em>is wherever life takes me with you.</em></p><span></span></div>
+          <div class="cover-monogram">N <b>♥</b> S</div>
+          <div class="cover-footer"><span>one more year of love</span></div>
+          <span class="cover-year">2027</span>
+        </article>
+
+        <article class="book-page month-page" data-page="1" aria-hidden="true"><div class="page-meta"><span>Chapter 01</span><span>January</span></div><div class="month-layout"><div class="month-copy"><p class="eyebrow">January</p><h2>A fresh page,<br /><em>with you.</em></h2><p>New beginnings feel warmer when I get to begin them beside you.</p><span class="month-number">01</span></div><figure class="month-photo"><img src="assets/month-photo-placeholder.svg" alt="January photo placeholder" /><figcaption>January · add your memory here</figcaption></figure></div></article>
+        <article class="book-page month-page" data-page="2" aria-hidden="true"><div class="page-meta"><span>Chapter 02</span><span>February</span></div><div class="month-layout reverse"><div class="month-copy"><p class="eyebrow">February</p><h2>Love looks<br /><em>like this.</em></h2><p>Quiet affection, shared glances, and a hundred tiny reasons to smile.</p><span class="month-number">02</span></div><figure class="month-photo"><img src="assets/month-photo-placeholder.svg" alt="February photo placeholder" /><figcaption>February · add your memory here</figcaption></figure></div></article>
+        <article class="book-page month-page" data-page="3" aria-hidden="true"><div class="page-meta"><span>Chapter 03</span><span>March</span></div><div class="month-layout"><div class="month-copy"><p class="eyebrow">March</p><h2>Growing<br /><em>together.</em></h2><p>Every season brings something new, and I love discovering it with you.</p><span class="month-number">03</span></div><figure class="month-photo"><img src="assets/month-photo-placeholder.svg" alt="March photo placeholder" /><figcaption>March · add your memory here</figcaption></figure></div></article>
+        <article class="book-page month-page" data-page="4" aria-hidden="true"><div class="page-meta"><span>Chapter 04</span><span>April</span></div><div class="month-layout reverse"><div class="month-copy"><p class="eyebrow">April</p><h2>Little joys,<br /><em>big love.</em></h2><p>Thank you for making ordinary days feel worth remembering.</p><span class="month-number">04</span></div><figure class="month-photo"><img src="assets/month-photo-placeholder.svg" alt="April photo placeholder" /><figcaption>April · add your memory here</figcaption></figure></div></article>
+        <article class="book-page month-page" data-page="5" aria-hidden="true"><div class="page-meta"><span>Chapter 05</span><span>May</span></div><div class="month-layout"><div class="month-copy"><p class="eyebrow">May</p><h2>My favourite<br /><em>kind of day.</em></h2><p>Any day with your hand in mine is already a good one.</p><span class="month-number">05</span></div><figure class="month-photo"><img src="assets/month-photo-placeholder.svg" alt="May photo placeholder" /><figcaption>May · add your memory here</figcaption></figure></div></article>
+        <article class="book-page month-page" data-page="6" aria-hidden="true"><div class="page-meta"><span>Chapter 06</span><span>June</span></div><div class="month-layout reverse"><div class="month-copy"><p class="eyebrow">June</p><h2>Halfway through,<br /><em>still my home.</em></h2><p>Somehow, wherever you are feels like the right place to be.</p><span class="month-number">06</span></div><figure class="month-photo"><img src="assets/month-photo-placeholder.svg" alt="June photo placeholder" /><figcaption>June · add your memory here</figcaption></figure></div></article>
+        <article class="book-page month-page" data-page="7" aria-hidden="true"><div class="page-meta"><span>Chapter 07</span><span>July</span></div><div class="month-layout"><div class="month-copy"><p class="eyebrow">July</p><h2>Sunlit days,<br /><em>soft hearts.</em></h2><p>You bring a little more light into every room, every plan, every year.</p><span class="month-number">07</span></div><figure class="month-photo"><img src="assets/month-photo-placeholder.svg" alt="July photo placeholder" /><figcaption>July · add your memory here</figcaption></figure></div></article>
+        <article class="book-page month-page" data-page="8" aria-hidden="true"><div class="page-meta"><span>Chapter 08</span><span>August</span></div><div class="month-layout reverse"><div class="month-copy"><p class="eyebrow">August</p><h2>Still learning<br /><em>your heart.</em></h2><p>There is always another beautiful thing to notice about you.</p><span class="month-number">08</span></div><figure class="month-photo"><img src="assets/month-photo-placeholder.svg" alt="August photo placeholder" /><figcaption>August · add your memory here</figcaption></figure></div></article>
+        <article class="book-page month-page" data-page="9" aria-hidden="true"><div class="page-meta"><span>Chapter 09</span><span>September</span></div><div class="month-layout"><div class="month-copy"><p class="eyebrow">September</p><h2>Our kind<br /><em>of magic.</em></h2><p>The best memories are the ones we create without even trying.</p><span class="month-number">09</span></div><figure class="month-photo"><img src="assets/month-photo-placeholder.svg" alt="September photo placeholder" /><figcaption>September · add your memory here</figcaption></figure></div></article>
+        <article class="book-page month-page" data-page="10" aria-hidden="true"><div class="page-meta"><span>Chapter 10</span><span>October</span></div><div class="month-layout reverse"><div class="month-copy"><p class="eyebrow">October</p><h2>Beautifully<br /><em>uncomplicated.</em></h2><p>With you, love gets to be both exciting and wonderfully easy.</p><span class="month-number">10</span></div><figure class="month-photo"><img src="assets/month-photo-placeholder.svg" alt="October photo placeholder" /><figcaption>October · add your memory here</figcaption></figure></div></article>
+        <article class="book-page month-page" data-page="11" aria-hidden="true"><div class="page-meta"><span>Chapter 11</span><span>November</span></div><div class="month-layout"><div class="month-copy"><p class="eyebrow">November</p><h2>Grateful for<br /><em>every version of NS.</em></h2><p>Thank you for growing, staying, and loving me through every chapter.</p><span class="month-number">11</span></div><figure class="month-photo"><img src="assets/month-photo-placeholder.svg" alt="November photo placeholder" /><figcaption>November · add your memory here</figcaption></figure></div></article>
+        <article class="book-page month-page" data-page="12" aria-hidden="true"><div class="page-meta"><span>Chapter 12</span><span>December</span></div><div class="month-layout reverse"><div class="month-copy"><p class="eyebrow">December</p><h2>And then,<br /><em>another year.</em></h2><p>One more year of memories made, lessons learned, and love that stayed.</p><span class="month-number">12</span></div><figure class="month-photo"><img src="assets/month-photo-placeholder.svg" alt="December photo placeholder" /><figcaption>December · add your memory here</figcaption></figure></div></article>
+
+        <article class="book-page letter-page" data-page="13" id="letter" aria-hidden="true">
+          <div class="letter-inner">
+            <p class="eyebrow">The last page is yours</p>
+            <h2>For you,<br /><em>my love.</em></h2>
+            <button class="gift-reveal" id="gift-reveal" type="button" aria-expanded="false" aria-controls="royal-letter">
+              <span class="gift-hint">A little surprise for you</span>
+              <span class="gift-box" aria-hidden="true"><span class="gift-lid"></span><span class="gift-body"></span><span class="gift-ribbon-v"></span><span class="gift-ribbon-h"></span><span class="gift-bow bow-left"></span><span class="gift-bow bow-right"></span><span class="gift-knot"></span></span>
+              <span class="gift-action">Tap to reveal <b>✦</b></span>
+            </button>
+            <div class="royal-letter" id="royal-letter" aria-hidden="true">
+              <span class="letter-corner corner-tl">❦</span><span class="letter-corner corner-tr">❦</span><span class="letter-corner corner-bl">❦</span><span class="letter-corner corner-br">❦</span>
+              <p class="letter-seal">✦</p>
+              <div class="letter-message">
+                <p>Hi Nutan,</p>
+                <p>Another year spent with you, and it was a very awesome, beautiful and lovely experience for me—with a lot of ups and downs, obviously. The downs were all on my side because I am not that good of a person, but whatever it was, we bore it together and finally made it through as well. Thanks to both of us.</p>
+                <p>Overall, I want to say a big sorry to you, because I made you suffer a lot in the year 2026. I always doubted you, was not always there when you needed me, never supported you with the kind of support you wanted from me, and on top of all that, I disrespected you a lot—really, a lot. I am very guilty for that.</p>
+                <p>I know this is something that may not be forgiven, and nothing can undo the things I have said or done. So I have only one thing to say: <strong>I AM SORRY 😞</strong></p>
+                <p>It is up to you whether you want to give me another chance or not, but from my side, I will never give up on you. I never had a giving-up kind of feeling, at least not in your case. Whether you choose me or not, I will always choose you, no matter what happens between us.</p>
+                <p>For this 2027 year, I hope and wish that you achieve all your dreams, receive all the happiness you deserve, and find all the prosperity you wish for. I will always be there with you as your biggest support system. I will try my best to make you forgive me and allow me to be yours forever.</p>
+                <p>Ending this with a note: you are truly the most beautiful, charming and caring person I have ever met—truthful, hardworking and extraordinary. I want to have you in my life forever.</p>
+                <p>I love you 3000, and I always will.</p>
+              </div>
+              <p class="signature">Yours,<br /><span>Sujeet</span> <b>♥</b></p>
+              <button class="replay-button" id="replay-button" type="button">Replay our little story <b>↺</b></button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <div class="book-controls wrap"><button class="control-button" data-action="prev" aria-label="Previous page">← <span>previous</span></button><div class="page-dots" id="page-dots" aria-label="Choose a page"></div><button class="control-button" data-action="next" aria-label="Next page"><span>next</span> →</button></div>
+      <p class="keyboard-hint">use the arrows or your keyboard · ← →</p>
+      <button class="background-toggle is-playing" id="background-toggle" type="button" aria-label="Pause background music" title="Pause background music">♫</button>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
